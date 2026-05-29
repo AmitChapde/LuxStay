@@ -1,0 +1,100 @@
+.page {
+  padding: 36px clamp(18px, 5vw, 88px);
+}
+
+.tableWrap {
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  border-collapse: collapse;
+  min-width: 760px;
+  width: 100%;
+}
+
+.tableWrap th,
+.tableWrap td {
+  border-bottom: 1px solid #e4ebf2;
+  padding: 14px;
+  text-align: left;
+}
+
+.badge {
+  background: #e7f6ee;
+  border-radius: 4px;
+  color: #08733a;
+  display: inline-block;
+  padding: 5px 8px;
+}
+
+.error {
+  color: #b72c2c;
+}
+
+.emptyState {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 8px;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+  margin: 24px auto;
+  max-width: 720px;
+  padding: 42px 24px;
+  text-align: center;
+}
+
+.emptyState svg {
+  color: #2d7a4f;
+}
+
+.mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.summaryList {
+  display: grid;
+  gap: 10px;
+  max-width: 440px;
+  width: 100%;
+}
+
+.summaryList span {
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.actions a {
+  background: #1a3c5e;
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 11px 14px;
+  text-decoration: none;
+}
+
+.tableWrap button,
+.tableWrap a {
+  background: #1a3c5e;
+  border: 0;
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  margin: 2px 4px 2px 0;
+  padding: 8px 10px;
+  text-decoration: none;
+}

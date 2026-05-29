@@ -1,0 +1,134 @@
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.panel h2 {
+  background: #f5f6f8;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+  padding: 18px 20px;
+}
+
+.panel p {
+  color: var(--text-muted);
+  margin: 18px 20px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px 18px;
+  grid-template-columns: 1fr 1fr;
+  padding: 18px 20px 22px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field input,
+.grid select,
+.promo input {
+  background: #f8f9fb;
+  border: 1px solid #dfe3ea;
+  border-radius: 12px;
+  font: inherit;
+  height: 44px;
+  padding: 0 14px;
+}
+
+.field span,
+.error {
+  color: var(--error);
+  font-size: 0.82rem;
+}
+
+.phoneGroup {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 120px 1fr;
+}
+
+.promo {
+  align-items: center;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr auto;
+  padding: 18px 20px 20px;
+}
+
+.promo span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.gateway {
+  align-items: center;
+  background: #f8f9fb;
+  border: 1px solid #dfe3ea;
+  border-radius: var(--radius-sm);
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 20px;
+  padding: 16px 18px;
+}
+
+.gateway label,
+.policy {
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+}
+
+.gateway strong {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.policy {
+  color: var(--text-muted);
+  margin: 0 20px 18px;
+}
+
+.payButton {
+  align-items: center;
+  background: var(--accent);
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--bg-dark);
+  cursor: pointer;
+  display: inline-flex;
+  float: right;
+  font-weight: 700;
+  gap: 10px;
+  margin: 0 20px 20px;
+  padding: 14px 20px;
+}
+
+.payButton:disabled {
+  background: rgba(201, 168, 76, 0.6);
+}
+
+@media (max-width: 720px) {
+  .grid,
+  .promo,
+  .gateway {
+    grid-template-columns: 1fr;
+  }
+
+  .gateway {
+    align-items: flex-start;
+    display: grid;
+  }
+}

@@ -1,0 +1,23 @@
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.nav a {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 6px;
+  color: #17324a;
+  display: inline-flex;
+  gap: 8px;
+  padding: 10px 14px;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  border-color: #087fbd;
+  color: #087fbd;
+}

@@ -1,0 +1,72 @@
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.summary h2 {
+  background: #f5f6f8;
+  color: var(--text);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+  padding: 18px 20px;
+}
+
+.dates,
+.row,
+.total {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px;
+}
+
+.dates {
+  border-bottom: 1px solid var(--border);
+  gap: 14px;
+}
+
+.dates div {
+  display: grid;
+  gap: 4px;
+}
+
+.dates div:nth-child(2) {
+  background: #f0f1f4;
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
+
+.dates div:last-child {
+  text-align: right;
+}
+
+.roomName {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 18px 20px 6px;
+}
+
+.row {
+  color: var(--text-muted);
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.total {
+  background: var(--accent);
+  color: var(--bg-dark);
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.empty {
+  color: var(--text-muted);
+  margin: 18px;
+}
