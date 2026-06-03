@@ -3,7 +3,7 @@ import styles from './RoomCard.module.css';
 
 const currency = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 });
 
-const RoomCard = ({ room, selected, onSelect, onDeselect }) => {
+const RoomCard = ({ room, selected, onSelect, onDeselect, onAddToEstimate }) => {
   return (
     <article className={`${styles.card} ${selected ? styles.selected : ''}`}>
       <img src={room.imageUrl} alt={room.name} />
@@ -31,6 +31,9 @@ const RoomCard = ({ room, selected, onSelect, onDeselect }) => {
             Select Room
           </button>
         )}
+        <button type="button" className={styles.secondaryButton} onClick={() => onAddToEstimate(room)} disabled={!room.availableRooms}>
+          Add to Estimate
+        </button>
       </div>
     </article>
   );

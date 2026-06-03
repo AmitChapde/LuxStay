@@ -70,3 +70,47 @@
   color: var(--text-muted);
   margin: 18px;
 }
+
+.cart {
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  gap: 10px;
+  padding: 14px 20px;
+}
+
+.cart h3,
+.cart p {
+  margin: 0;
+}
+
+.cart h3 {
+  color: var(--primary);
+  font-size: 1rem;
+}
+
+.cart p {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.cartRow {
+  align-items: center;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr 62px auto;
+}
+
+.cartRow select {
+  border: 1px solid #cfd9e3;
+  border-radius: 4px;
+  padding: 6px;
+}
+
+.cartRow button {
+  background: #526070;
+  border: 0;
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 7px 9px;
+}

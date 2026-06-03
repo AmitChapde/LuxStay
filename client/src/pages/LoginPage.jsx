@@ -37,7 +37,6 @@ const LoginPage = () => {
         <label>Password<input type="password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} required /></label>
         <button disabled={loading}>{loading ? 'Signing in...' : 'Login'}</button>
         <p>New customer? <Link to="/register">Create an account</Link></p>
-        <small>Admin demo: admin@luxstay.com / admin123</small>
       </form>
     </main>
   );

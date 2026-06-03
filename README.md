@@ -169,7 +169,7 @@ Backend: `http://localhost:5000`
 
 ## AI Usage Disclosure
 
-This project was developed primarily through independent implementation. AI tools (OpenAI Codex/ChatGPT) were used sparingly for limited support such as boilerplate generation, documentation assistance, and occasional code review, while all core development, integration, and decision-making were handled manually.
+This project was developed primarily through independent implementation. AI tools (ChatGPT) were used sparingly for limited support such as boilerplate generation, documentation assistance, and occasional code review, while all core development, integration, and decision-making were handled manually.
 
 ## Hosting Notes
 
@@ -180,4 +180,8 @@ Deployment Details
 - Database: MongoDB 
 
 Set `VITE_API_URL` on the frontend to the deployed backend API URL.
+
+## Performance Note
+
+Website is hosted on **Render's free plan**, the first API request may delay by 30–60 seconds as Render spins up the instance after inactivity. Subsequent requests within an active session will be faster.
 # LuxStay
